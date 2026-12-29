@@ -7,7 +7,7 @@
 [![GitHub Pull Requests](https://img.shields.io/github/stars/Zhou-Li-Bin/Tvbox-QingNing?logo=Undertale)](https://github.com/Zhou-Li-Bin/Tvbox-QingNing/stargazers)
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=22&duration=4000&pause=1000&color=140900&center=true&vCenter=true&width=550&height=30&lines=%E2%AD%90%E4%BC%98%E8%B4%A8%E6%8E%A5%E5%8F%A3%C2%B7%E7%9B%B4%E6%92%AD%E6%BA%90%C2%B7%E7%9B%B8%E5%85%B3%E8%BD%AF%E4%BB%B6%E5%92%8C%E7%BD%91%E7%AB%99%E7%9A%84%E6%90%9C%E9%9B%86%E5%88%86%E4%BA%AB%E2%AD%90)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&duration=4000&pause=1000&color=43132E&center=true&vCenter=true&width=435&lines=%E2%9C%A8%E5%90%84%E7%B1%BB%E5%A5%BD%E7%94%A8%E5%A3%B3%E5%AD%90%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90%E5%88%86%E4%BA%AB%E2%9C%A8)](https://git.io/typing-svg)
 
 您是第  <img src="https://profile-counter.glitch.me/Zhou-Li-Bin/count.svg" />位访问者
 <br><br>
